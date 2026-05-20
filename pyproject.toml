@@ -1,0 +1,18 @@
+[project]
+name = "chaosvm-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi[standard]>=0.128.8",
+    "pychaosvm>=0.5.4",
+]
+
+[tool.uv.sources]
+pychaosvm = { index = "aioqzone" }
+
+[[tool.uv.index]]
+name = "aioqzone"
+url = "https://aioqzone.github.io/aioqzone-index/simple"
+explicit = true
